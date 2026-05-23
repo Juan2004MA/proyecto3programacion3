@@ -1,0 +1,11 @@
+# Compilados Maven
+target/
+
+# NetBeans / IDE
+nbproject/private/
+build/
+dist/
+*.class
+
+# Sistema
+.DS_Store
